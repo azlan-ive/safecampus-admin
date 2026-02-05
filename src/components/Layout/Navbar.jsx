@@ -53,7 +53,7 @@ export default function Navbar() {
                     </div>
                     <div className="flex items-center">
                         <span className="text-sm text-gray-500 mr-4">
-                            Admin: <span className="font-semibold text-gray-700">{user?.displayName || user?.email || 'Loading...'}</span>
+                            Admin: <NavLink to="/profile" className="font-semibold text-gray-700 hover:text-purple-600 transition-colors">{user?.displayName || user?.email || 'Loading...'}</NavLink>
                         </span>
                         <button
                             onClick={handleLogout}
